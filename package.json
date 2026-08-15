@@ -1,0 +1,12 @@
+{
+  "name": "ts_merge_sorted_array_asc_project",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
